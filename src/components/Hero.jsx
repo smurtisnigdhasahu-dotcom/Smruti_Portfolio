@@ -69,7 +69,7 @@ const Hero = ({ dark, setDark }) => {
       <div className="z-10 max-w-xl text-center md:text-left">
         <h1 className="text-5xl md:text-6xl font-bold">
           Hi, I'm{" "}
-          <span className="text-blue-600 dark:text-blue-300">Bibhuti</span>
+          <span className="text-blue-600 dark:text-blue-300">Smruti</span>
         </h1>
 
         <p className="mt-4 text-lg opacity-90 leading-relaxed">
@@ -82,7 +82,7 @@ const Hero = ({ dark, setDark }) => {
           
           {/* VIEW RESUME */}
           <a
-            href="/BibhutiPradhan.pdf"
+            href="/SmrutiResume1.pdf"
             target="_blank"
             rel="noopener noreferrer"
             className="px-6 py-3 bg-purple-600 text-white rounded-lg shadow-lg 

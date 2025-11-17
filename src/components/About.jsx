@@ -12,7 +12,7 @@ export default function About() {
         <h1 className="section-title text-white">About Me</h1>
 
         <p className="section-text text-white">
-          Hi, I'm <span className="highlight font-bold text-white">Bibhuti Pradhan</span>, 
+          Hi, I'm <span className="highlight font-bold text-white">Smruti Snigdha Sahu</span>, 
           a 4th-year B.Tech student at GIET University, Gunupur, with strong skills in 
           frontend development, MERN stack, and Java full-stack application development.
           I specialize in creating clean, responsive, and user-friendly interfaces using 
@@ -32,7 +32,7 @@ export default function About() {
         {/* LinkedIn Button */}
         <div className="mt-6">
           <motion.a
-            href="https://www.linkedin.com/in/bibhuti-pradhan-3938b1306/"
+            href="https://www.linkedin.com/in/smurti-snigdha-sahu-5536a7306/"
             target="_blank"
             rel="noopener noreferrer"
             whileHover={{ scale: 1.08 }}

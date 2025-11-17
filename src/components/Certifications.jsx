@@ -19,7 +19,8 @@ export default function Certifications() {
 
   const achievements = [
     { title: "Gold Badge in Java DSA on HackerRank", icon: Medal },
-    { title: "2nd Prize in 200m Running", icon: Trophy },
+    { title: "1st Prize in 100m Running", icon: Trophy },
+    { title: "2nd Prize in Triple Jump", icon: Trophy },
   ];
 
   return (

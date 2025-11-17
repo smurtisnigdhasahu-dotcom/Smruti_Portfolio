@@ -1,12 +1,12 @@
 export default function Contact() {
   const personalDetails = [
-    { label: "Date of Birth", value: "08/08/2003" },
-    { label: "Gender", value: "Male" },
-    { label: "Father's Name", value: "Mr. Ashok Kumar Pradhan" },
-    { label: "Address", value: "Patharapunji, Erendra, Ganjam, Odisha" },
-    { label: "Alternate Phone", value: "8789176461" },
+    { label: "Date of Birth", value: "14/07/2004" },
+    { label: "Gender", value: "Female" },
+    { label: "Father's Name", value: "Mr. Santosh Kumar Sahu" },
+    { label: "Address", value: "Balliguda, Kandhamal, Odisha" },
+    { label: "Alternate Phone", value: "7978175189" },
     { label: "Languages Known", value: "English, Hindi, Odia" },
-    { label: "Interests & Hobbies", value: "Travelling, Reading Books" },
+    { label: "Interests & Hobbies", value: "Drawing, Making Art & Crafts, Reading Books" },
   ];
 
   return (

@@ -7,21 +7,21 @@ export default function Education() {
       year: "2022 - 2026",
       institute: "Gandhi Institute of Engineering and Technology University, Gunupur",
       board: "GIET UNIVERSITY",
-      result: "7.4 CGPA",
+      result: "7.8 CGPA",
     },
     {
       degree: "+2 Science",
       year: "2020-2022",
-      institute: "Binayak Acharya H.S. School, Berhampur",
+      institute: "Vignan Institute Technology and Management, Berhampur",
       board: "CHSE",
-      result: "71.5%",
+      result: "77%",
     },
     {
       degree: "10th",
       year: "2020",
-      institute: "S R K Bidyapeetha, Erendra",
+      institute: "Saraswati Sishu Vidya Mandir, Balliguda",
       board: "HSE",
-      result: "65.17%",
+      result: "63%",
     },
   ];
 
